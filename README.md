@@ -6,7 +6,7 @@ Projeto desenvolvido por **Tiago Silva** para reunir, em uma interface única, v
 
 > **Portfólio / demonstração:** este repositório apresenta uma ferramenta independente, não oficial da SUSEP. A utilização não substitui os sistemas de envio, os manuais vigentes nem a revisão regulatória por profissionais responsáveis.
 
-## O que a plataforma faz
+## O que a plataforma faz ?
 
 - **Importação de JSONs:** seleção de pasta, arquivos avulsos ou geração de amostras sintéticas para demonstração.
 - **Central de Validação:** resumo de conformidade, análise por campo e regra, contadores de erros/alertas e detalhamento das inconsistências com rastreabilidade até o registro.
@@ -18,7 +18,7 @@ Projeto desenvolvido por **Tiago Silva** para reunir, em uma interface única, v
 - **Continuidade bimestral:** acompanhamento das reclamações pendentes (status `4`) entre competências até a atualização para um status encerrado (`1`, `2` ou `3`).
 - **Exportações:** relatórios e tabelas em CSV/JSON, conforme a funcionalidade, com proteção de identificadores pessoais por padrão.
 
-## Como utilizar
+## Como utilizar ?
 
 1. Abra a versão publicada no navegador ou o arquivo `index.html` localmente.
 2. Use **Gerar amostra** para conhecer a ferramenta sem utilizar dados reais.
