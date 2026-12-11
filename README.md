@@ -94,8 +94,9 @@ Se o repositório contiver o arquivo completo como `index.html`, basta abri-lo n
 ## Autoria
 
 **Tiago Silva**  
-Projeto de engenharia front-end, validação de dados regulatórios e visualização analítica.
+Lead Chapter Processos & Automação
 
----
 
-*Projeto independente para fins de demonstração técnica e portfólio. Não é um produto oficial ou endossado pela SUSEP.*
+## Aviso
+
+Este repositório é uma **demonstração profissional**. Não representa um produto oficial da organização, não concede acesso a ambientes corporativos e não deve conter informações confidenciais. Marcas e nomes de terceiros, quando mencionados, pertencem a seus respectivos titulares.
